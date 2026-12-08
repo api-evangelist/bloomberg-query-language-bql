@@ -81,29 +81,30 @@ Everything profiled for Bloomberg Query Language (BQL) is published on APIs.io r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bloomberg Query Language Bql Domain Security](https://apis.io/security/bloomberg-query-language-bql/bloomberg-query-language-bql-domain-security/)
+- [Bloomberg Query Language (BQL) Domain Security](https://apis.io/security/bloomberg-query-language-bql/bloomberg-query-language-bql-domain-security/)
+- [Bloomberg Query Language (BQL) Vulnerability Disclosure](https://apis.io/security/bloomberg-query-language-bql/bloomberg-query-language-bql-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Bloomberg Query Language Bql Plans Pricing](https://apis.io/plans/bloomberg-query-language-bql/bloomberg-query-language-bql-plans-pricing/)
+- [Bloomberg Query Language (BQL) Plans Pricing](https://apis.io/plans/bloomberg-query-language-bql/bloomberg-query-language-bql-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Bloomberg Query Language Bql Rate Limits](https://apis.io/rate-limits/bloomberg-query-language-bql/bloomberg-query-language-bql-rate-limits/)
+- [Bloomberg Query Language (BQL) Rate Limits](https://apis.io/rate-limits/bloomberg-query-language-bql/bloomberg-query-language-bql-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Bloomberg Query Language Bql Finops](https://apis.io/finops/bloomberg-query-language-bql/bloomberg-query-language-bql-finops/)
+- [Bloomberg Query Language (BQL) Finops](https://apis.io/finops/bloomberg-query-language-bql/bloomberg-query-language-bql-finops/)
 
 ## Where to find this API
 
@@ -112,23 +113,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://bloomberg.com)
 - [Documentation](https://www.bloomberg.com/professional/support/api-library/)
 - [Support](https://www.bloomberg.com/professional/support/)
+- [Security](https://www.bloomberg.com/responsible-disclosure)
 - [Terms of service](https://www.bloomberg.com/notices/tos/)
 - [Privacy policy](https://www.bloomberg.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 17.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
+| Discoverability | 67.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 28.9 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 34.0 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 14.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -136,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -147,12 +149,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloomberg-query-language-bql/](https://apis.io/providers/bloomberg-query-language-bql/).
 
